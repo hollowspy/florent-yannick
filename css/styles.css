@@ -11382,3 +11382,70 @@ section#contact form#contactForm .invalid-feedback {
 .legal-back a:hover {
   text-decoration: underline;
 }
+
+/* Identité du client : logo original recadré visuellement, sans modifier le fichier. */
+#mainNav,
+#mainNav.navbar-shrink {
+  background: #fff;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e7e9e9;
+  box-shadow: 0 3px 18px rgba(33, 37, 41, .04);
+}
+#mainNav .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0;
+  margin-right: 20px;
+  line-height: 1;
+  color: #24333b;
+  text-transform: none;
+  letter-spacing: normal;
+}
+#mainNav .site-logo-frame {
+  position: relative;
+  display: block;
+  flex: 0 0 104px;
+  width: 104px;
+  height: 76px;
+  overflow: hidden;
+}
+#mainNav .navbar-brand img.site-logo,
+#mainNav.navbar-shrink .navbar-brand img.site-logo {
+  position: absolute;
+  width: 166px;
+  max-width: none;
+  height: 108px;
+  top: -13px;
+  left: -33px;
+  margin: 0;
+  transition: none;
+}
+#mainNav .site-brand-copy { display: flex; flex-direction: column; gap: 9px; }
+#mainNav .site-brand-name { font-size: 1.1rem; font-weight: 700; }
+#mainNav .site-brand-trade { font-size: .58rem; font-weight: 400; letter-spacing: .035em; color: #646c70; }
+#mainNav .navbar-nav .nav-item .nav-link { color: #34454e; font-size: .8rem; }
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link.active { color: #007ca7; }
+#mainNav .navbar-toggler { color: #34454e; border-color: #d5dde0; }
+#mainNav a:focus-visible { outline: 2px solid #007ca7; outline-offset: 4px; }
+@media (max-width: 1199.98px) and (min-width: 992px) {
+  #mainNav .navbar-nav .nav-item { margin-right: .35rem; }
+  #mainNav .site-brand-trade { font-size: .5rem; }
+  #mainNav .navbar-brand { gap: 8px; }
+  #mainNav .site-brand-name { font-size: .95rem; }
+}
+@media (max-width: 991.98px) {
+  #mainNav .site-logo-frame { width: 74px; flex-basis: 74px; height: 52px; }
+  #mainNav .navbar-brand img.site-logo,
+  #mainNav.navbar-shrink .navbar-brand img.site-logo { width: 116px; height: 75.4px; top: -9px; left: -23px; }
+  #mainNav .navbar-brand { gap: 10px; margin-right: 8px; }
+  #mainNav .site-brand-name { font-size: .9rem; }
+  #mainNav .site-brand-trade { font-size: .49rem; letter-spacing: 0; }
+}
+@media (max-width: 374.98px) {
+  #mainNav .site-brand-name { font-size: .75rem; }
+  #mainNav .site-brand-trade { max-width: 125px; line-height: 1.5; white-space: normal; }
+  #mainNav .navbar-brand { gap: 6px; }
+}
